@@ -15,6 +15,12 @@ v0.3, dated today, and commits nothing. -->
 
 ## Fixes
 
+# v0.6 · 2026-12-13
+
+## Gameplay
+
+- A build for Macs with Apple silicon, in the launcher and on the release page.
+
 # v0.5 · 2026-12-03
 
 ## Interface
