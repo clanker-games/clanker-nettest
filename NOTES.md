@@ -15,6 +15,18 @@ v0.3, dated today, and commits nothing. -->
 
 ## Fixes
 
+# v0.7 · 2026-12-16
+
+## Gameplay
+
+- Matches can be played in the browser, on the games page: host or join there, against players in a browser or on the desktop.
+- A player in a browser is reached directly, with no relay. If two players' networks cannot reach each other that way, the match does not start for them.
+- Everyone in a match needs this version.
+
+## Interface
+
+- F3 says how each other player is reached: straight, through a relay, or over WebRTC, which is how a browser is reached.
+
 # v0.6 · 2026-12-13
 
 ## Gameplay
