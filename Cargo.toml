@@ -56,4 +56,4 @@ opt-level = 0
 # The engine's commit this game is built with, which CI checks out beside it.
 # `cargo ship pin` writes it (A99).
 [workspace.metadata.engine]
-rev = "c4e740d543d12cb2403819235a8def65a155331a"
+rev = "147dcd1c9e41ce64e35e7ec722298013b72a32b8"

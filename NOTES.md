@@ -15,6 +15,12 @@ v0.3, dated today, and commits nothing. -->
 
 ## Fixes
 
+# v0.8 · 2026-12-16
+
+## Fixes
+
+- A match no longer freezes on "Player 3 is joining" when someone joins it while it runs. Everyone in the match needs this version.
+
 # v0.7 · 2026-12-16
 
 ## Gameplay
