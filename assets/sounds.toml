@@ -1,12 +1,15 @@
 # Net Test's sounds. Each seat hears only what it did.
 # `cargo sim sound` writes each as a WAV and a picture.
+# Each is 20 dB under the preset as drawn, a tenth of its level: they were far too loud.
 
 # This player shot a bolt.
 [shot]
 preset = "laser"
 seed = 2
+energy = -46.0
 
 # A bolt of this player's struck a chaser.
 [pop]
 preset = "pickup"
 seed = 4
+energy = -44.4

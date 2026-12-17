@@ -15,6 +15,8 @@ v0.3, dated today, and commits nothing. -->
 
 ## Fixes
 
+- The shot and the pop are much quieter: they were far too loud.
+
 # v0.8 · 2026-12-16
 
 ## Fixes
