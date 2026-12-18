@@ -13,7 +13,7 @@ is late, and the chasers make each of those steps cost something.
 ## The test
 
 1. Both players get the launcher from
-   <https://github.com/msholmesdev/clanker-games/releases/latest>, start it,
+   <https://github.com/clanker-games/clanker-games.github.io/releases/latest>, start it,
    and choose `Sign in`. Windows warns about a program that is not signed:
    `More info`, then `Run anyway`.
 2. Both install and start `Net Test` from the launcher's list.
