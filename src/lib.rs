@@ -354,6 +354,7 @@ impl World {
 impl Game for World {
     const NAME: &'static str = "nettest";
     const TITLE: &'static str = "Net Test";
+    const ICON: Option<&'static [u8]> = Some(include_bytes!("../icon.png"));
     const PLAYERS: u32 = PLAYERS as u32;
     const CANVAS_SIZE: (u32, u32) = (WIDTH as u32, HEIGHT as u32);
     const POINTER: bool = true;
