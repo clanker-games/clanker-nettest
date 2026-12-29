@@ -15,6 +15,13 @@ v0.3, dated today, and commits nothing. -->
 
 ## Fixes
 
+# v0.11 · 2026-12-29
+
+## Fixes
+
+- A player on the desktop who leaves a match with someone in a browser can rejoin it after half a minute away or more. Before, the browser said "The match stopped" by then. Everyone in the match needs this version.
+- A player who joins a match and leaves at once no longer stops it for the others.
+
 # v0.10 · 2026-12-23
 
 ## Interface
