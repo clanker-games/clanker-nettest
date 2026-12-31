@@ -13,9 +13,13 @@ v0.3, dated today, and commits nothing. -->
 
 ## Interface
 
-- The launcher shows how long you have played, without the menu and pauses. It counts from this version on.
-
 ## Fixes
+
+# v0.12 · 2026-12-31
+
+## Interface
+
+- The launcher shows how long you have played, without the menu and pauses. It counts from this version on.
 
 # v0.11 · 2026-12-29
 
